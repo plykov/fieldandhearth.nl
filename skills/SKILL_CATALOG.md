@@ -1,12 +1,13 @@
-# Skill catalog (71 active skills; social-media-bible retired)
+# Skill catalog (73 active skills; social-media-bible retired)
 
-Audit result: all 71 pass quick_validate; every folder name matches its `name`; every description is under the 1,024-character limit (longest: strategy planner 1,022, content-engine-audience-business 1,004, email-web-conversion 1,013); every skill has guardrails; none has been tested against live prompts yet. The 48 in sections 1-9 were audited together earlier; the 23 added later (Strategic Selling, Addicted to the Process, Origin Notes GTM, LinkedIn) were each validated when built.
+Audit result: all 73 pass quick_validate; every folder name matches its `name`; every description is under the 1,024-character limit (longest: strategy planner 1,022, content-engine-audience-business 1,004, email-web-conversion 1,013); every skill has guardrails; none has been tested against live prompts yet. The 48 in sections 1-9 were audited together earlier; the 25 added later (Strategic Selling, Addicted to the Process, Origin Notes GTM, LinkedIn, Cold Email Manifesto) were each validated when built.
+Updated 27 Nov 2026: meddicc-deal-qualification gained Lahoutifard's Always Be Qualifying additions (`references/abq-additions.md`); your own jmm-outbound-prospecting gained Tech-Powered Sales (`references/sequence-architecture-and-triggers.md`). Both validated.
 Legend: (S) = built earlier in the session from a single book, (G) = generated from a compendium or multi-agent run. Sizes: SKILL.md 31-92 lines, 5-33 KB of references each.
 
 ## 1. Sales, prospecting and deals
 | Skill | Use it for | Source |
 |---|---|---|
-| meddicc-deal-qualification | qualify/score/forecast B2B deals, test champions, go-live plans | Whyte, MEDDICC |
+| meddicc-deal-qualification | qualify/score/forecast B2B deals, test champions, payback, value triangle, go-live plans | Whyte, MEDDICC; Lahoutifard, Always Be Qualifying |
 | sell-by-chat | LinkedIn/DM selling conversations, follow-up cadence | Seven Figure Creators (S) |
 | trust-based-selling | stalled deals, ghosting, zero-pressure close | Lakajev, F*ck Selling (S) |
 | negotiation-and-difficult-conversations | negotiating, hard talks, changing minds | Voss, Fisher/Ury, Crucial Conversations etc. (G) |
@@ -17,6 +18,9 @@ Legend: (S) = built earlier in the session from a single book, (G) = generated f
 | transactional-sales-call-process | structure a short-cycle sales call and close | Leese, Addicted to the Process |
 | sales-script-and-product-mastery | build the script, know the product, handle objections | Leese, Addicted to the Process |
 | sales-rep-mindset-and-daily-routine | rep habits, consistency, daily activity routine | Leese, Addicted to the Process |
+| cold-email-manifesto-campaigns | offer and guarantee, five-part cold email, follow-ups, list and title ladder, reply/no-show scripts, first call; PR, podcast, job emails | Berman & Indries, The Cold Email Manifesto |
+| cold-email-team-ops | five outbound roles with lead/lag measures, pay and clawback, commission-only teams, sales meeting | Berman & Indries, The Cold Email Manifesto |
+| jmm-outbound-prospecting (yours, updated) | cold calls, spear emails, sequences, triggers, multi-threading, signals | Justin Michael; Michael & Hughes, Tech-Powered Sales |
 | ai-agent-sales-team-playbook | pilot and govern AI SDR/AE agents, win-back, inbound chat | Origin Notes, SaaStr teardown |
 
 ## 2. Marketing, positioning and content
@@ -131,6 +135,9 @@ Each pair below now has a one-line "for X use Y" pointer at the end of its descr
 | email-blueprint vs email-web-conversion | both about email | blueprint = list-to-client sequences; conversion = campaign testing and web/SEO |
 | charisma vs rapport-likability vs likable-copywriting | rapport overlap | spoken skills vs psychology vs writing; fine |
 | sell-by-chat vs your jmm-outbound-prospecting | DM vs cold-call/email | fine |
+| cold-email-manifesto-campaigns vs jmm-outbound-prospecting | both write cold emails | Manifesto = one contact per company, compliment + case study, volume into a niche; JMM = multi-threaded, trigger-led, multichannel sequences and calls. Both descriptions point to each other's use; A/B test "Quick question" rather than pick a side |
+| cold-email-team-ops vs leadership-and-team-building | both about managing people | team-ops = outbound roles, KPIs and comp; leadership = general team leadership frameworks |
+| cold-email-manifesto-campaigns vs email-blueprint | both email | Manifesto = cold outreach to strangers; blueprint = nurture emails to an opted-in list |
 | strategic-selling-blue-sheet vs meddicc-deal-qualification | both qualify complex B2B deals | Blue Sheet = Miller Heiman planning and buying-influence mapping; MEDDICC = forecast-grade qualification checklist. Use one per deal, or MEDDICC for forecast and Blue Sheet for stakeholder plan |
 | transactional-sales-call-process vs strategic-selling skills | short-cycle vs complex sales | route by deal length: transactional = one-call or short cycle; strategic-selling = multi-stakeholder deals |
 | ai-startup-gtm-tactics vs gtm-tactic-library | both hold Replit tactics | skill = four Replit tactics in depth; library = cross-company search and fit tool |
@@ -141,7 +148,7 @@ Each pair below now has a one-line "for X use Y" pointer at the end of its descr
 | linkedin-client-attraction-content-system vs sell-by-chat | both cover DMs | client-attraction = what the post asks and the first reply; sell-by-chat = the DM selling conversation after |
 
 ## Practical points
-- Context cost: each description is roughly 800-1,000 characters, so all 71 add about 62 KB of metadata. Install by category set (for example Sales + Marketing, GTM, or Productivity + Mindset) rather than all at once.
+- Context cost: each description is roughly 800-1,000 characters, so all 73 add about 64 KB of metadata. Install by category set (for example Sales + Marketing, GTM, or Productivity + Mindset) rather than all at once.
 - Quality uniformity: Safko & Brake skills have shorter SKILL.md bodies (31-37 lines) than the Productivity Game ones (45-65 lines); both are valid, but the shorter ones lean more on reference files.
 - Copyright: everything is paraphrased; the earlier single-book skills (Seven Figure Creators, The Like Switch) and book-derived skills are for personal use; do not redistribute.
 - Evidence quality: the Origin Notes figures are company-reported and dated; the LinkedIn skills rest on a report with an unverifiable method (see their `references/evidence-notes.md`). Treat numbers as illustrations.
